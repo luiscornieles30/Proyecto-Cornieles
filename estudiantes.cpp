@@ -19,7 +19,7 @@ int main() {
         std::cout << "\033[36m" << "1- Agregar Estudiantes" << "\033[0m" << std::endl;
         std::cout << "\033[36m" << "2- Visualizar Promedios" << "\033[0m" << std::endl;
         std::cout << "\033[36m" << "3- Salir" << "\033[0m" << std::endl;
-        opcion = pedir_entero("¿Que quieres hacer? Elige una opcion: ", 1, 3);
+        opcion = pedir_entero("Que quieres hacer, Elige una opcion: ", 1, 3);
         switch (opcion) {
             case 1:
                 agregar_estudiantes(estudiantes, cantidad, 100);
@@ -28,7 +28,7 @@ int main() {
                 visualizar_promedios(estudiantes, cantidad);
                 break;
             case 3:
-                std::cout << "\033[92m" << "¡Gracias por usar el sistema, hasta pronto!" << "\033[0m" << std::endl;
+                std::cout << "\033[92m" << "Gracias por usar el sistema, hasta pronto" << "\033[0m" << std::endl;
                 std::cout << "\033[31m" << "Programa Finalizado" << "\033[0m" << std::endl;
                 break;
         }
