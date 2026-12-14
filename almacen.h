@@ -1,6 +1,6 @@
 #include <iostream>
 #include <fstream>
-// Backend humilde
+// Backend humilde.
 int cargar_estudiantes(Estudiante estudiantes[], int maximo) {
     int cantidad = 0;
     std::ifstream archivo("chicosychicas.txt");
